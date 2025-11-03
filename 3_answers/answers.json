@@ -1,0 +1,255 @@
+{
+  "general_flow": {
+    "greeting": [
+      {
+        "type": "static",
+        "key": "greeting_hello"
+      },
+      {
+        "type": "dynamic",
+        "value": "customer_name_polite"
+      }
+    ],
+    "closing_fcr": [
+      {
+        "type": "static",
+        "key": "fcr_question"
+      }
+    ],
+    "transfer_to_agent": [
+      {
+        "type": "static",
+        "key": "transfer_agent_message"
+      }
+    ],
+    "fallback_cannot_understand": [
+      {
+        "type": "static",
+        "key": "fallback_message"
+      }
+    ]
+  },
+  "intent_responses": {
+    "INTENT_STATUS_TRACKING": {
+      "IN_TRANSIT": [
+        {
+          "type": "static",
+          "key": "status_check_generic"
+        },
+        {
+          "type": "static",
+          "key": "status_in_transit_prefix"
+        },
+        {
+          "type": "dynamic",
+          "value": "courierCompany"
+        },
+        {
+          "type": "static",
+          "key": "status_in_transit_suffix_1"
+        },
+        {
+          "type": "dynamic",
+          "value": "estimatedDeliveryDate"
+        },
+        {
+          "type": "static",
+          "key": "status_in_transit_suffix_2"
+        },
+        {
+          "type": "dynamic",
+          "value": "trackingNumber"
+        },
+        {
+          "type": "static",
+          "key": "status_courier_note_prefix"
+        },
+        {
+          "type": "dynamic",
+          "value": "courierNote"
+        }
+      ],
+      "DELAYED": [
+        {
+          "type": "static",
+          "key": "status_check_generic"
+        },
+        {
+          "type": "static",
+          "key": "status_delayed_prefix"
+        },
+        {
+          "type": "dynamic",
+          "value": "delayReason"
+        },
+        {
+          "type": "static",
+          "key": "status_delayed_suffix_1"
+        },
+        {
+          "type": "dynamic",
+          "value": "estimatedDeliveryDate"
+        },
+        {
+          "type": "static",
+          "key": "status_delayed_suffix_2"
+        }
+      ],
+      "DELIVERY_FAILED": {
+        "with_reschedule": [
+          {
+            "type": "static",
+            "key": "status_check_generic"
+          },
+          {
+            "type": "static",
+            "key": "status_failed_prefix_unfortunate"
+          },
+          {
+            "type": "dynamic",
+            "value": "courierCompany"
+          },
+          {
+            "type": "static",
+            "key": "status_failed_suffix_1"
+          },
+          {
+            "type": "dynamic",
+            "value": "courierNote"
+          },
+          {
+            "type": "static",
+            "key": "status_failed_suffix_2_rescheduled"
+          },
+          {
+            "type": "dynamic",
+            "value": "rescheduledDeliveryDate"
+          },
+          {
+            "type": "static",
+            "key": "status_failed_suffix_3_planned"
+          }
+        ],
+        "no_reschedule": [
+          {
+            "type": "static",
+            "key": "status_check_generic"
+          },
+          {
+            "type": "static",
+            "key": "status_failed_prefix_unfortunate"
+          },
+          {
+            "type": "dynamic",
+            "value": "courierCompany"
+          },
+          {
+            "type": "static",
+            "key": "status_failed_suffix_1"
+          },
+          {
+            "type": "dynamic",
+            "value": "courierNote"
+          },
+          {
+            "type": "static",
+            "key": "status_failed_suffix_no_reschedule"
+          }
+        ]
+      },
+      "DELIVERED": [
+        {
+          "type": "static",
+          "key": "status_check_generic"
+        },
+        {
+          "type": "static",
+          "key": "status_delivered_prefix"
+        },
+        {
+          "type": "dynamic",
+          "value": "deliveryDate"
+        },
+        {
+          "type": "static",
+          "key": "status_delivered_suffix_1"
+        },
+        {
+          "type": "dynamic",
+          "value": "courierNote"
+        },
+        {
+          "type": "static",
+          "key": "status_delivered_suffix_2"
+        }
+      ]
+    },
+    "INTENT_ADDRESS_UPDATE": {
+      "default": [
+        {
+          "type": "static",
+          "key": "address_update_message"
+        }
+      ]
+    },
+    "INTENT_SECURITY": {
+      "default": [
+        {
+          "type": "static",
+          "key": "security_message"
+        }
+      ]
+    },
+    "INTENT_NOTIFICATION": {
+      "default": [
+        {
+          "type": "static",
+          "key": "notification_message"
+        }
+      ]
+    },
+    "INTENT_DELIVERY_ISSUE": {
+      "default": [
+        {
+          "type": "static",
+          "key": "delivery_issue_message"
+        }
+      ]
+    },
+    "INTENT_AGENT_REQUEST": {
+      "default": [
+        {
+          "type": "static",
+          "key": "agent_request_message"
+        }
+      ]
+    }
+  },
+  "static_audio_keys": {
+    "greeting_hello": "Merhaba",
+    "fcr_question": "Size yardımcı olabileceğim farklı bir konu var mı?",
+    "transfer_agent_message": "Elbette, sizi hemen bir müşteri temsilcimize aktarıyorum. Lütfen hattan ayrılmayın.",
+    "fallback_message": "Özür dilerim, talebinizi tam olarak anlayamadım. Lütfen farklı bir şekilde tekrar eder misiniz?",
+    "status_check_generic": "Hemen kontrol ediyorum... Evet, kayıtlara göre...",
+    "status_in_transit_prefix": "kartınız şu anda",
+    "status_in_transit_suffix_1": "ile yolda görünüyor. Tahmini teslim tarihi",
+    "status_in_transit_suffix_2": ". Kargo takip numaranız",
+    "status_courier_note_prefix": ". Kuryenin bıraktığı not ise:",
+    "status_delayed_prefix": "kartınızın teslimatında anlık bir gecikme yaşanıyor. Gecikme nedeni:",
+    "status_delayed_suffix_1": ". Endişelenmeyin, güncellenmiş tahmini teslim tarihi",
+    "status_delayed_suffix_2": "olarak görünüyor. Anlayışınız için teşekkür ederiz.",
+    "status_failed_prefix_unfortunate": "Görünüşe göre",
+    "status_failed_suffix_1": "teslimatı denemiş ancak ne yazık ki başarılı olamamış. Kurye notu:",
+    "status_failed_suffix_2_rescheduled": ". İyi haber şu ki, yeni bir teslimat denemesi",
+    "status_failed_suffix_3_planned": "tarihi için planlanmış.",
+    "status_failed_suffix_no_reschedule": ". Konuyla ilgili detaylı bilgi alabilmeniz ve çözümü hızlandırmak için sizi bir müşteri temsilcimize aktarıyorum.",
+    "status_delivered_prefix": "kartınız",
+    "status_delivered_suffix_1": "tarihinde başarıyla teslim edilmiş görünüyor. Kurye notuna göre,",
+    "status_delivered_suffix_2": ". Kartınızı teslim aldığınızı teyit edebilir misiniz?",
+    "address_update_message": "Adres değişikliği talebinizi anladım. Güvenliğiniz için bu işlemi sesli yanıttan gerçekleştiremiyoruz. Doğrulama ve güncelleme için sizi hemen bir müşteri temsilcimize bağlıyorum.",
+    "security_message": "Güvenlik kurallarımız gereği, kartınız sadece kimlik kontrolüyle size veya sizin imza karşılığı teslim alması için yetkilendirdiğiniz bir kişiye teslim edilebilir.",
+    "notification_message": "Elbette. Kartınız kargoya verildiği anda, takip numaranızı ve kargo bilgilerini içeren bir SMS ve e-posta alacaksınız. Bu bilgilerle teslimat sürecini anlık olarak takip edebilirsiniz.",
+    "delivery_issue_message": "Kartınızla ilgili bir sorun yaşamanıza çok üzüldüm. Konuyu hemen inceleyip çözüm üretebilmemiz için sizi müşteri temsilcimize aktarıyorum.",
+    "agent_request_message": "Elbette, sizi hemen bir müşteri temsilcimize aktarıyorum. Lütfen hattan ayrılmayın."
+  }
+}

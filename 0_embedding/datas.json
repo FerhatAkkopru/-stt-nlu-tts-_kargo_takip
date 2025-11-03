@@ -1,0 +1,192 @@
+[
+  {
+    "id": "GT_001",
+    "soru": "Kartım nerede?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_002",
+    "soru": "Kargomun durumunu öğrenebilir miyim?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_003",
+    "soru": "Kartım kargoya verildi mi?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_004",
+    "soru": "Kartım ne zaman kargoya verilecek?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_005",
+    "soru": "Hangi kargo şirketiyle yolladınız?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_006",
+    "soru": "Kargo takip numaram nedir?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_007",
+    "soru": "Bana bir kargo takip no verebilir misiniz?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_008",
+    "soru": "Kart hangi adrese gönderildi?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "GT_009",
+    "soru": "Teslimat adresimi görebilir miyim?",
+    "cevap": "INTENT_STATUS_TRACKING"
+  },
+  {
+    "id": "AG_001",
+    "soru": "Adresimi değiştirmek istiyorum.",
+    "cevap": "INTENT_ADDRESS_UPDATE"
+  },
+  {
+    "id": "AG_002",
+    "soru": "Kartım yanlış adrese gönderilmiş, düzeltebilir miyim?",
+    "cevap": "INTENT_ADDRESS_UPDATE"
+  },
+  {
+    "id": "AG_003",
+    "soru": "Kargo yolda ama adresim değişti, ne yapmalıyım?",
+    "cevap": "INTENT_ADDRESS_UPDATE"
+  },
+  {
+    "id": "AG_004",
+    "soru": "Teslimat adresimi güncelleyebilir miyim?",
+    "cevap": "INTENT_ADDRESS_UPDATE"
+  },
+  {
+    "id": "AG_005",
+    "soru": "Taşındım, yeni adresimi nasıl bildiririm?",
+    "cevap": "INTENT_ADDRESS_UPDATE"
+  },
+  {
+    "id": "TS_001",
+    "soru": "Kartım ne zaman elime ulaşır?",
+    "cevap": "INTENT_DELIVERY_TIME"
+  },
+  {
+    "id": "TS_002",
+    "soru": "Tahmini teslim tarihi nedir?",
+    "cevap": "INTENT_DELIVERY_TIME"
+  },
+  {
+    "id": "TS_003",
+    "soru": "Normalden uzun sürdü, bir sorun mu var?",
+    "cevap": "INTENT_DELIVERY_TIME"
+  },
+  {
+    "id": "TS_004",
+    "soru": "Teslimat neden gecikti?",
+    "cevap": "INTENT_DELIVERY_TIME"
+  },
+  {
+    "id": "TS_005",
+    "soru": "Kartım kaybolmuş olabilir mi?",
+    "cevap": "INTENT_DELIVERY_TIME"
+  },
+  {
+    "id": "TS_006",
+    "soru": "Hala gelmedi.",
+    "cevap": "INTENT_DELIVERY_TIME"
+  },
+  {
+    "id": "GV_001",
+    "soru": "Başka biri kartımı alabilir mi?",
+    "cevap": "INTENT_SECURITY"
+  },
+  {
+    "id": "GV_002",
+    "soru": "Ben evde yoksam ailemden biri alabilir mi?",
+    "cevap": "INTENT_SECURITY"
+  },
+  {
+    "id": "GV_003",
+    "soru": "Teslim sırasında kimlik kontrolü yapılacak mı?",
+    "cevap": "INTENT_SECURITY"
+  },
+  {
+    "id": "GV_004",
+    "soru": "Kartım kargodayken çalınırsa ne olur?",
+    "cevap": "INTENT_SECURITY"
+  },
+  {
+    "id": "DS_001",
+    "soru": "Kartım ulaşmadı, yeniden gönderim isteyebilir miyim?",
+    "cevap": "INTENT_DELIVERY_ISSUE"
+  },
+  {
+    "id": "DS_002",
+    "soru": "Kargo teslim edildi görünüyor ama elime ulaşmadı.",
+    "cevap": "INTENT_DELIVERY_ISSUE"
+  },
+  {
+    "id": "DS_003",
+    "soru": "Bana teslim edilmedi ama sistemde teslim edildi yazıyor.",
+    "cevap": "INTENT_DELIVERY_ISSUE"
+  },
+  {
+    "id": "DS_004",
+    "soru": "Kartım hasarlı geldi, nasıl yenisini talep ederim?",
+    "cevap": "INTENT_DELIVERY_ISSUE"
+  },
+  {
+    "id": "DS_005",
+    "soru": "Kurye gelmiş ama evde bulamamış, şimdi ne olacak?",
+    "cevap": "INTENT_DELIVERY_ISSUE"
+  },
+  {
+    "id": "DS_006",
+    "soru": "Kartım ilk uğramada teslim edilemedi, tekrar gelecek mi?",
+    "cevap": "INTENT_DELIVERY_ISSUE"
+  },
+  {
+    "id": "BS_001",
+    "soru": "Kart gönderildiğinde SMS alacak mıyım?",
+    "cevap": "INTENT_NOTIFICATION"
+  },
+  {
+    "id": "BS_002",
+    "soru": "Bana e-posta ile bilgi verilecek mi?",
+    "cevap": "INTENT_NOTIFICATION"
+  },
+  {
+    "id": "BS_003",
+    "soru": "Kartımın teslimat aşamalarını nasıl takip edebilirim?",
+    "cevap": "INTENT_NOTIFICATION"
+  },
+  {
+    "id": "BS_004",
+    "soru": "Kargo süreci hakkında nasıl bilgi alırım?",
+    "cevap": "INTENT_NOTIFICATION"
+  },
+  {
+    "id": "AR_001",
+    "soru": "Müşteri temsilcisine bağlanmak istiyorum.",
+    "cevap": "INTENT_AGENT_REQUEST"
+  },
+  {
+    "id": "AR_002",
+    "soru": "Biriyle konuşabilir miyim?",
+    "cevap": "INTENT_AGENT_REQUEST"
+  },
+  {
+    "id": "AR_003",
+    "soru": "Operatöre aktar.",
+    "cevap": "INTENT_AGENT_REQUEST"
+  },
+  {
+    "id": "AR_004",
+    "soru": "Canlı desteğe bağlan.",
+    "cevap": "INTENT_AGENT_REQUEST"
+  }
+]

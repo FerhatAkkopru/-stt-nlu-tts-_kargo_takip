@@ -1,0 +1,40 @@
+# OS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual envs
+.env
+.venv
+venv/
+env/
+
+# IDE
+.idea/
+.vscode/
+
+# Logs
+*.log
+
+# Generated audio
+4_1_piper/static_audio_piper/*.wav
+4_1_piper/*.wav
+4_1_piper/temp_audio*/
+5_main_bot/*.wav
+
+# Large/generated artifacts
+0_embedding/embeddings.npy
+0_embedding/faiss_index.index
+
+# Caches
+**/__pycache__/
+**/.ipynb_checkpoints/
+
